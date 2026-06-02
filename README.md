@@ -8,7 +8,7 @@
 
 <p align="center">
   A production iOS app I designed, built, and shipped to the App Store solo.<br>
-  <a href="https://steadypair.com">steadypair.com</a> · iOS · SwiftUI + Firebase
+  <a href="https://steadypair.com">steadypair.com</a> · <a href="https://apps.apple.com/app/id6762072141">App&nbsp;Store</a> · SwiftUI + Firebase
 </p>
 
 ---
@@ -69,7 +69,7 @@ Everything. Product strategy and positioning · information architecture · UX d
 ## Links
 
 - 🌐 **[steadypair.com](https://steadypair.com)**
-- 📱 **Live on the iOS App Store** *(link below)*
+- 📱 **[Download on the App Store](https://apps.apple.com/app/id6762072141)**
 - 🔒 Source private — available to walk through on request
 
 ---
