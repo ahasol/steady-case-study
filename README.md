@@ -60,7 +60,7 @@ A notification on the Explorer's phone also fires on the Anchor's. The shared vi
 
 - **Real-time, two-device model.** Both Explorer and Anchor see the same task state update live — the core "being seen" mechanic depends on sync that never feels like it's waiting on the network.
 - **Security model as a first-class surface.** Because two people share one space, *who can see and change what* is the hard part. The rules enforce pairing, role-based permissions, and strict pair-scoping regardless of what the client tries.
-- **Built solo, AI-assisted.** I directed AI engineering agents (Claude Code) to produce, test, and iterate on production Swift and Cloud Functions across **250+ commits** — owning the requirements, acceptance criteria, and review at every step.
+- **Built solo.** Production Swift and a Firebase Cloud Functions backend across **250+ commits** — sole owner of architecture, implementation, and release, from first prototype to App Store.
 
 ## What I owned
 
